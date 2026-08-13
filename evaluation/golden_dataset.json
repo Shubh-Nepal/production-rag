@@ -1,0 +1,902 @@
+[
+  {
+    "id": "q001",
+    "question": "Who founded Amazon?",
+    "reference": "Amazon was founded by Jeff Bezos.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q002",
+    "question": "When was Amazon founded?",
+    "reference": "Amazon was founded on July 5, 1994.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q003",
+    "question": "Where was Amazon founded?",
+    "reference": "Amazon was founded in Bellevue, Washington.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q004",
+    "question": "What was Amazon originally called?",
+    "reference": "Amazon was originally founded as Cadabra.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q005",
+    "question": "When did Amazon launch its website?",
+    "reference": "Amazon's website launched on July 16, 1995.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q006",
+    "question": "When did Amazon go public?",
+    "reference": "Amazon went public in May 1997.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q007",
+    "question": "What did Amazon initially sell?",
+    "reference": "Amazon initially operated as an online bookstore selling books.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q008",
+    "question": "Why did Jeff Bezos choose Seattle for Amazon?",
+    "reference": "Bezos chose Seattle because of its technical talent, smaller population, and proximity to a major book distribution warehouse in Roseburg, Oregon.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q009",
+    "question": "When did Amazon begin selling music and videos?",
+    "reference": "Amazon began selling music and videos in 1998.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q010",
+    "question": "When did Amazon begin international operations?",
+    "reference": "Amazon began international operations in 1998 by acquiring online booksellers in the UK and Germany.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q011",
+    "question": "When did Amazon launch AWS?",
+    "reference": "Amazon launched Amazon Web Services in 2002.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q012",
+    "question": "What did AWS initially provide?",
+    "reference": "AWS initially provided APIs for web developers to build web applications on top of Amazon's e-commerce platform.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q013",
+    "question": "When did Amazon launch Fulfillment by Amazon?",
+    "reference": "Amazon launched Fulfillment by Amazon in 2006.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q014",
+    "question": "What is Fulfillment by Amazon used for?",
+    "reference": "Fulfillment by Amazon allows individuals and small companies to sell products using Amazon's warehouses and fulfillment infrastructure.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q015",
+    "question": "How much did Amazon pay for Audible?",
+    "reference": "Amazon bought Audible for about $300 million in March 2008.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q016",
+    "question": "When did Amazon acquire Goodreads?",
+    "reference": "Amazon bought Goodreads in March 2013.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q017",
+    "question": "How much did Amazon pay for Twitch?",
+    "reference": "Amazon acquired Twitch for $970 million in August 2014.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q018",
+    "question": "How much did Amazon pay for Whole Foods?",
+    "reference": "Amazon purchased Whole Foods Market for $13.7 billion in 2017.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q019",
+    "question": "How much did Amazon pay for Ring?",
+    "reference": "Amazon bought Ring for $1 billion in 2018.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q020",
+    "question": "Where are Amazon's global headquarters?",
+    "reference": "Amazon's global headquarters occupy buildings across Seattle's South Lake Union, Denny Triangle, and Downtown neighborhoods.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q021",
+    "question": "Where are Amazon's European headquarters?",
+    "reference": "Amazon's European headquarters are in Luxembourg City, Luxembourg.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q022",
+    "question": "Where are Amazon's UK headquarters?",
+    "reference": "Amazon's UK headquarters are at Principal Place in Shoreditch, London.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q023",
+    "question": "Where is Amazon's largest campus?",
+    "reference": "Amazon's largest campus is in Nanakramguda, Hyderabad, India.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q024",
+    "question": "How large is Amazon's Hyderabad campus?",
+    "reference": "The Hyderabad campus occupies 9.5 acres and houses more than 15,000 employees.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q025",
+    "question": "When did Andy Jassy become Amazon CEO?",
+    "reference": "Andy Jassy replaced Jeff Bezos as CEO on July 5, 2021.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q026",
+    "question": "When did Amazon launch Astro?",
+    "reference": "Amazon announced Astro, its first household robot, in September 2021.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q027",
+    "question": "What is Amazon Rufus?",
+    "reference": "Rufus is Amazon's chatbot for shopping assistance, including product recommendations, shopping-list advice, and product comparisons.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q028",
+    "question": "When did Amazon become part of the Dow Jones Industrial Average?",
+    "reference": "Amazon became a component of the Dow Jones Industrial Average on February 26, 2024.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q029",
+    "question": "What happened to Amazon's planned New York HQ2 site?",
+    "reference": "Amazon canceled its planned New York City HQ2 site on February 14, 2019.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q030",
+    "question": "What is AWS?",
+    "reference": "Amazon Web Services is an Amazon subsidiary that provides on-demand cloud computing platforms and APIs.",
+    "source": "docs/Amazon.txt"
+  },
+  {
+    "id": "q031",
+    "question": "Who incorporated Tesla Motors?",
+    "reference": "Tesla Motors was incorporated by Martin Eberhard and Marc Tarpenning.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q032",
+    "question": "When was Tesla incorporated?",
+    "reference": "Tesla Motors was incorporated on July 1, 2003.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q033",
+    "question": "What was Tesla originally called?",
+    "reference": "The company was incorporated as Tesla Motors, Inc.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q034",
+    "question": "Who were Tesla's original founders?",
+    "reference": "Martin Eberhard and Marc Tarpenning incorporated Tesla Motors; a 2009 settlement allowed Eberhard, Tarpenning, Wright, Musk, and Straubel to call themselves co-founders.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q035",
+    "question": "When did Elon Musk become Tesla chairman?",
+    "reference": "Elon Musk became Tesla's chairman in February 2004 after leading the company's first funding round.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q036",
+    "question": "When did Elon Musk become Tesla CEO?",
+    "reference": "Elon Musk succeeded Ze'ev Drori as CEO in October 2008.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q037",
+    "question": "What was Tesla's first production car?",
+    "reference": "Tesla's first production car was the Roadster sports car.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q038",
+    "question": "When did Tesla begin producing the Roadster?",
+    "reference": "Tesla began production of the Roadster in 2008.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q039",
+    "question": "When did Tesla begin producing the Model S?",
+    "reference": "Tesla began producing the Model S in June 2012.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q040",
+    "question": "When did Tesla begin producing the Model X?",
+    "reference": "Tesla began producing the Model X in 2015.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q041",
+    "question": "When did Tesla begin producing the Model 3?",
+    "reference": "Tesla began producing the Model 3 in 2017.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q042",
+    "question": "When did Tesla introduce the Model Y?",
+    "reference": "Tesla introduced the Model Y in March 2019, with deliveries starting in March 2020.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q043",
+    "question": "When did Tesla introduce the Cybertruck?",
+    "reference": "Tesla announced the Cybertruck in November 2019 and deliveries began on November 30, 2023.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q044",
+    "question": "When did Tesla purchase the NUMMI plant?",
+    "reference": "Tesla purchased the NUMMI plant in Fremont, California, from Toyota in May 2010 for $42 million.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q045",
+    "question": "How much did Tesla pay for the NUMMI plant?",
+    "reference": "Tesla paid $42 million for the NUMMI plant.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q046",
+    "question": "When did Tesla go public?",
+    "reference": "Tesla went public on June 29, 2010.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q047",
+    "question": "What was Tesla's IPO price per share?",
+    "reference": "Tesla's IPO opened at $17 per share.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q048",
+    "question": "When did Tesla acquire SolarCity?",
+    "reference": "Tesla purchased SolarCity in November 2016.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q049",
+    "question": "How much did Tesla pay for SolarCity?",
+    "reference": "Tesla acquired SolarCity in an all-stock deal valued at $2.6 billion.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q050",
+    "question": "What is Tesla Energy?",
+    "reference": "Tesla Energy is the subsidiary formed from the merger of Tesla's battery energy storage division with SolarCity.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q051",
+    "question": "Where is Tesla's legal headquarters?",
+    "reference": "Tesla's legal headquarters are in Austin, Texas, at the Gigafactory Texas site.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q052",
+    "question": "When did Tesla move its legal headquarters to Texas?",
+    "reference": "Tesla announced the relocation of its legal headquarters from Palo Alto to Gigafactory Texas in Austin on December 1, 2021.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q053",
+    "question": "Where is Tesla's global engineering headquarters?",
+    "reference": "Tesla announced a global engineering headquarters in Palo Alto.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q054",
+    "question": "Where is Tesla's European headquarters?",
+    "reference": "Tesla's European headquarters are in the Netherlands, as part of its facilities in Tilburg.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q055",
+    "question": "When did Tesla open Gigafactory Shanghai?",
+    "reference": "Gigafactory Shanghai began production of Model 3 vehicles in October 2019.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q056",
+    "question": "Where is Gigafactory Berlin?",
+    "reference": "Gigafactory Berlin is in Grünheide, Germany.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q057",
+    "question": "Where is Gigafactory Texas?",
+    "reference": "Gigafactory Texas is in Austin, Texas.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q058",
+    "question": "What vehicles are produced at Gigafactory Texas?",
+    "reference": "Gigafactory Texas produces the Tesla Cybertruck and Model Y vehicles for the Eastern United States.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q059",
+    "question": "What is Tesla's North American Charging Standard?",
+    "reference": "The North American Charging Standard is an electric-vehicle charging connector system developed by Tesla.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q060",
+    "question": "When did Tesla open the Supercharger network?",
+    "reference": "Tesla introduced the Supercharger network on September 24, 2012, with six stations in California.",
+    "source": "docs/Tesla.txt"
+  },
+  {
+    "id": "q061",
+    "question": "Who founded Google?",
+    "reference": "Google was founded by Larry Page and Sergey Brin.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q062",
+    "question": "When was Google founded?",
+    "reference": "Google was founded in 1998.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q063",
+    "question": "When did Google go public?",
+    "reference": "Google went public through an initial public offering in 2004.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q064",
+    "question": "Who became Google's CEO in 2015?",
+    "reference": "Sundar Pichai became Google's CEO in 2015, replacing Larry Page.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q065",
+    "question": "Who became Alphabet's CEO in 2019?",
+    "reference": "Sundar Pichai became Alphabet's CEO in 2019 as well.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q066",
+    "question": "What is Google's headquarters called?",
+    "reference": "Google's headquarters in Mountain View, California is called the Googleplex.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q067",
+    "question": "Where is Google's headquarters?",
+    "reference": "Google's headquarters is in Mountain View, California.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q068",
+    "question": "How many Google offices were reported worldwide in the corpus?",
+    "reference": "The corpus reports 86 Google office locations worldwide.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q069",
+    "question": "How many Google offices are reported in North America?",
+    "reference": "The corpus reports 32 Google offices in North America.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q070",
+    "question": "Which U.S. state had the most Google offices according to the corpus?",
+    "reference": "California had the most Google offices, with nine including the Googleplex.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q071",
+    "question": "How many Google offices were reported in Europe?",
+    "reference": "The corpus reports 24 Google offices in Europe.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q072",
+    "question": "How many Google offices were reported in the Asia-Pacific region?",
+    "reference": "The corpus reports 26 Google offices in the Asia-Pacific region.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q073",
+    "question": "Where is Google's European Google Ads headquarters?",
+    "reference": "Google's Dublin, Ireland office is described as the headquarters of Google Ads for Europe.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q074",
+    "question": "What was planned for Google's London headquarters?",
+    "reference": "Google announced plans for a 1 million square foot London headquarters able to accommodate 4,500 employees.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q075",
+    "question": "How much was Google's Hudson Square headquarters project expected to cost?",
+    "reference": "The planned Google Hudson Square headquarters was announced as a $1 billion project.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q076",
+    "question": "How large was Google's Hudson Square headquarters planned to be?",
+    "reference": "The planned Google Hudson Square headquarters was 1,700,000 square feet.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q077",
+    "question": "How much did Alphabet pay for Chelsea Market?",
+    "reference": "Alphabet bought the nearby Chelsea Market building for $2.4 billion in March 2018.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q078",
+    "question": "How much did Google pay for the building at 111 Eighth Avenue?",
+    "reference": "Google bought the building housing its New York office for a deal valued at around $1.9 billion.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q079",
+    "question": "How large was Google's planned Hyderabad campus?",
+    "reference": "Google's planned Hyderabad campus was reported as able to accommodate 13,000 employees.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q080",
+    "question": "What did Google Search index?",
+    "reference": "Google Search indexed billions of web pages.",
+    "source": "docs/Google.txt"
+  },
+  {
+    "id": "q081",
+    "question": "Who founded NVIDIA?",
+    "reference": "NVIDIA was founded by Jensen Huang, Chris Malachowsky, and Curtis Priem.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q082",
+    "question": "When was NVIDIA founded?",
+    "reference": "NVIDIA was founded on April 5, 1993.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q083",
+    "question": "Where did NVIDIA's founders first agree to start the company?",
+    "reference": "The three founders agreed to start NVIDIA at a Denny's roadside diner on Berryessa Road in East San Jose.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q084",
+    "question": "What were the professional backgrounds of NVIDIA's three founders?",
+    "reference": "Jensen Huang had worked at LSI Logic and AMD, Chris Malachowsky worked at Sun Microsystems, and Curtis Priem had worked at IBM and Sun Microsystems.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q085",
+    "question": "Where was NVIDIA's original headquarters office?",
+    "reference": "After outgrowing Curtis Priem's townhouse, NVIDIA's original headquarters office was in Sunnyvale, California.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q086",
+    "question": "What was NVIDIA's first graphics accelerator?",
+    "reference": "NVIDIA's first graphics accelerator was the NV1.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q087",
+    "question": "What kind of primitives did the NV1 process?",
+    "reference": "The NV1 was designed to process quadrilateral primitives using forward texture mapping.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q088",
+    "question": "Why did the NV1 fail to gain traction?",
+    "reference": "The NV1 failed to gain traction after Microsoft's DirectX platform chose not to support other graphics software and Direct3D exclusively supported triangles.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q089",
+    "question": "Which game console company partnered with NVIDIA on a graphics chip?",
+    "reference": "NVIDIA partnered with Sega to supply the graphics chip for the Dreamcast console.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q090",
+    "question": "What was NVIDIA's Tegra 3?",
+    "reference": "Tegra 3 was an ARM-based system-on-a-chip for mobile devices.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q091",
+    "question": "When did NVIDIA release Tegra 3?",
+    "reference": "NVIDIA released Tegra 3 in November 2011.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q092",
+    "question": "What did NVIDIA claim about Tegra 3's CPU?",
+    "reference": "NVIDIA claimed Tegra 3 featured the first-ever quad-core mobile CPU.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q093",
+    "question": "Which company did NVIDIA agree to acquire for $367 million?",
+    "reference": "NVIDIA agreed to acquire Icera, a UK baseband-chip maker, for $367 million.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q094",
+    "question": "What did NVIDIA unveil in January 2013?",
+    "reference": "NVIDIA unveiled Tegra 4 and the NVIDIA Shield in January 2013.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q095",
+    "question": "What was NVIDIA Shield?",
+    "reference": "NVIDIA Shield was an Android-based handheld game console powered by Tegra 4.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q096",
+    "question": "Which company did NVIDIA acquire PGI from?",
+    "reference": "NVIDIA announced the acquisition of PGI from STMicroelectronics.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q097",
+    "question": "When did NVIDIA announce plans for its new headquarters?",
+    "reference": "NVIDIA announced plans for its new headquarters in February 2013.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q098",
+    "question": "What shape were NVIDIA's new headquarters buildings designed around?",
+    "reference": "NVIDIA's new headquarters consists of two giant triangle-shaped buildings.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q099",
+    "question": "Why did NVIDIA choose triangles as the headquarters design theme?",
+    "reference": "Jensen Huang explained that the triangle is the fundamental building block of computer graphics.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q100",
+    "question": "Where are NVIDIA's new headquarters buildings located?",
+    "reference": "The new NVIDIA headquarters buildings are in Santa Clara, California, west of the old headquarters across San Tomas Expressway.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q101",
+    "question": "What are the two major NVIDIA headquarters buildings called?",
+    "reference": "The two buildings are called Endeavor and Voyager.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q102",
+    "question": "When did NVIDIA open Endeavor?",
+    "reference": "Endeavor was the first of the two new NVIDIA headquarters buildings and was shown in 2017.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q103",
+    "question": "When did NVIDIA open Voyager?",
+    "reference": "NVIDIA opened Voyager in May 2022.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q104",
+    "question": "How does Voyager's triangle theme differ from Endeavor's?",
+    "reference": "Voyager uses the triangle theme more sparingly than the smaller Endeavor building.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q105",
+    "question": "What did Jensen Huang say NVIDIA was open to in 2022?",
+    "reference": "Jensen Huang said NVIDIA was open to having Intel manufacture its chips in the future.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q106",
+    "question": "Where did NVIDIA plan to open a research center in 2022?",
+    "reference": "NVIDIA planned to open a new research center in Yerevan, Armenia.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q107",
+    "question": "What automotive chip did NVIDIA announce in September 2022?",
+    "reference": "NVIDIA announced its next-generation automotive-grade chip, Drive Thor.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q108",
+    "question": "With which institutions did NVIDIA collaborate on healthcare software?",
+    "reference": "NVIDIA announced a collaboration with the Broad Institute of MIT and Harvard involving its AI-powered healthcare software suite Clara.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q109",
+    "question": "What software products are included in NVIDIA Clara according to the corpus?",
+    "reference": "The Clara suite includes Parabricks and MONAI.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q110",
+    "question": "When did NVIDIA reach a $1 trillion valuation?",
+    "reference": "NVIDIA became the seventh U.S. company to reach a $1 trillion valuation in 2023.",
+    "source": "docs/Nvidia.txt"
+  },
+  {
+    "id": "q111",
+    "question": "Where is YouTube's headquarters?",
+    "reference": "YouTube's headquarters is in San Bruno, California.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q112",
+    "question": "When did YouTube move to San Bruno?",
+    "reference": "YouTube moved to a new office in San Bruno, California, in October 2006.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q113",
+    "question": "Who became YouTube CEO in 2014?",
+    "reference": "Susan Wojcicki became CEO of YouTube in February 2014.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q114",
+    "question": "When did YouTube expand its headquarters in San Bruno?",
+    "reference": "YouTube expanded its San Bruno headquarters in January 2016.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q115",
+    "question": "How much did YouTube pay for the San Bruno office park?",
+    "reference": "YouTube purchased the office park for $215 million.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q116",
+    "question": "How much space did YouTube's expanded San Bruno complex have?",
+    "reference": "The complex had 51,468 square metres, or 554,000 square feet, of space.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q117",
+    "question": "How many employees could YouTube's San Bruno complex accommodate?",
+    "reference": "The San Bruno complex could accommodate up to 2,800 employees.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q118",
+    "question": "When did YouTube launch YouTube Kids?",
+    "reference": "YouTube released YouTube Kids in 2015.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q119",
+    "question": "Who was YouTube Kids designed for?",
+    "reference": "YouTube Kids was designed to provide an experience optimized for children.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q120",
+    "question": "What features did YouTube Kids provide?",
+    "reference": "YouTube Kids included a simplified interface, curated age-appropriate channel selections, and parental controls.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q121",
+    "question": "When did YouTube launch YouTube Gaming?",
+    "reference": "YouTube launched YouTube Gaming in 2015.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q122",
+    "question": "What was YouTube Gaming intended to compete with?",
+    "reference": "YouTube Gaming was intended to compete with Amazon-owned Twitch.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q123",
+    "question": "When did Lady Gaga's Bad Romance become the most-viewed video?",
+    "reference": "Lady Gaga's 'Bad Romance' became the most-viewed video in April 2010.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q124",
+    "question": "When did Bad Romance reach 200 million views?",
+    "reference": "Lady Gaga's 'Bad Romance' became the first video to reach 200 million views on May 9, 2010.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q125",
+    "question": "Which company did YouTube partner with in April 2009?",
+    "reference": "YouTube partnered with Vevo in April 2009.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q126",
+    "question": "Who replaced Hurley as head of YouTube in 2010?",
+    "reference": "Salar Kamangar took over as head of YouTube in October 2010.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q127",
+    "question": "What happened in the Viacom lawsuit against YouTube?",
+    "reference": "The United States Court of Appeals for the Second Circuit ruled that YouTube was not liable, and YouTube won the case in 2012.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q128",
+    "question": "When did YouTube win the Viacom lawsuit?",
+    "reference": "YouTube won the Viacom lawsuit in 2012 after the Court of Appeals ruled it was not liable.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q129",
+    "question": "What happened at YouTube's headquarters in April 2018?",
+    "reference": "A shooting occurred at YouTube's headquarters in San Bruno, California, in April 2018, wounding four people and resulting in the shooter's death.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q130",
+    "question": "Where was YouTube's headquarters located in April 2017?",
+    "reference": "YouTube's headquarters was in San Bruno, California.",
+    "source": "docs/YouTube.txt"
+  },
+  {
+    "id": "q131",
+    "question": "What is the capital of Nepal?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q132",
+    "question": "Who founded Microsoft?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q133",
+    "question": "What is Apple's current market capitalization?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q134",
+    "question": "What is the population of Kathmandu?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q135",
+    "question": "Who is the current president of Nepal?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q136",
+    "question": "What is the GDP of the United States?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q137",
+    "question": "What is the population of India in 2026?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q138",
+    "question": "Who invented the World Wide Web?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q139",
+    "question": "What programming language was created by Guido van Rossum?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q140",
+    "question": "What is the headquarters of Microsoft?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q141",
+    "question": "Who founded Apple?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q142",
+    "question": "What is Apple's revenue for 2025?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q143",
+    "question": "When was Facebook founded?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q144",
+    "question": "Who founded Netflix?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q145",
+    "question": "What is Netflix's headquarters location?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q146",
+    "question": "How many employees does Microsoft have?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q147",
+    "question": "What is the price of Bitcoin today?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q148",
+    "question": "What is the current exchange rate between USD and NPR?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q149",
+    "question": "What is the capital of Germany?",
+    "reference": "",
+    "source": ""
+  },
+  {
+    "id": "q150",
+    "question": "What is the current population of the United States?",
+    "reference": "",
+    "source": ""
+  }
+]
